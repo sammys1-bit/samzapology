@@ -1,0 +1,56 @@
+<html>
+<body style="background:#ffb6c1; text-align:center; font-family:Arial; color:white;">
+
+<h1 id="title">(>_<) I messed up...</h1>
+
+<p id="text" style="font-size:18px;">
+(╥﹏╥) I didn’t mean to hurt you <br>
+You really mean everything to me...
+</p>
+
+<h2>Give me another chance? <3</h2>
+
+<button onclick="sayYes()" 
+style="padding:10px 20px; border-radius:20px;">
+Yes 💖</button>
+
+<button onclick="sayNo()" 
+style="padding:10px 20px; border-radius:20px;">
+No 😢</button>
+
+<p id="extra" style="margin-top:20px;"></p>
+
+<script>
+var noTexts = [
+  "please 🥺",
+  "don’t do this 💔",
+  "I’ll fix everything 😭",
+  "you’re too important to lose 💞",
+  "just one more chance? 🧸",
+  "okay... I’ll ask again 💔"
+];
+
+var i = 0;
+
+function sayNo() {
+  document.getElementById("extra").innerHTML = noTexts[i];
+  i = (i + 1) % noTexts.length;
+}
+
+function sayYes() {
+  document.body.innerHTML = `
+  <div style="margin-top:100px; text-align:center; color:white;">
+    <h1>💖 You said YES 💖</h1>
+    <p style="font-size:20px;">
+      I promise I’ll do better this time 😭💞 <br>
+      Thank you for giving me another chance 🧸✨ <br><br>
+      You’re really special to me <3
+    </p>
+    <h2>Happy Valentine again 💕</h2>
+  </div>
+  `;
+}
+</script>
+
+</body>
+</html>
